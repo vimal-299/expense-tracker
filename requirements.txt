@@ -1,0 +1,6 @@
+streamlit
+pillow
+sqlite3-binary
+python-dotenv
+google-generativeai
+
